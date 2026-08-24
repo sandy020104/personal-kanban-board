@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.markdown-body :is(h1, h2, h3) {
+  @apply mb-1 mt-2 font-semibold text-slate-800;
+}
+.markdown-body h1 {
+  @apply text-base;
+}
+.markdown-body h2 {
+  @apply text-sm;
+}
+.markdown-body p {
+  @apply my-1.5 leading-relaxed;
+}
+.markdown-body ul {
+  @apply my-1.5 list-disc pl-5;
+}
+.markdown-body ol {
+  @apply my-1.5 list-decimal pl-5;
+}
+.markdown-body code {
+  @apply rounded bg-slate-100 px-1 py-0.5 text-xs;
+}
+.markdown-body pre {
+  @apply my-1.5 overflow-x-auto rounded-md bg-slate-100 p-2 text-xs;
+}
+.markdown-body a {
+  @apply text-indigo-600 underline;
+}
+.markdown-body blockquote {
+  @apply my-1.5 border-l-2 border-slate-300 pl-3 italic text-slate-500;
+}
